@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Arfa Travels & Tours</title>
+
+
+    <!-- Bootstrap CSS -->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- Google Font: Poppins -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="home.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        .travel-popup {
+
+            display: none;
+            position: fixed;
+            inset: 0;
+
+            background: rgba(0, 0, 0, 0.65);
+
+            justify-content: center;
+            align-items: center;
+
+            z-index: 99999;
+
+        }
+
+
+        .travel-popup-box {
+
+            width: 450px;
+            max-width: 90%;
+
+            background: white;
+
+            padding: 40px;
+
+            border-radius: 25px;
+
+            text-align: center;
+
+            box-shadow: 0 20px 50px rgba(0, 0, 0, .3);
+
+            animation: popupShow .5s ease;
+
+        }
+
+
+        @keyframes popupShow {
+
+            from {
+
+                transform: translateY(50px);
+                opacity: 0;
+
+            }
+
+            to {
+
+                transform: translateY(0);
+                opacity: 1;
+
+            }
+
+        }
+
+
+
+        .popup-close {
+
+            position: absolute;
+
+            border: none;
+
+            background: none;
+
+            font-size: 30px;
+
+            cursor: pointer;
+
+        }
+
+
+        .popup-content h2 {
+
+            color: #004aad;
+
+        }
+
+
+        .popup-features {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 10px;
+
+            margin: 20px 0;
+
+        }
+
+
+        .popup-features div {
+
+            padding: 10px;
+
+            background: #f1f7ff;
+
+            border-radius: 10px;
+
+        }
+
+
+        .popup-content input {
+
+            width: 90%;
+
+            padding: 14px;
+
+            border-radius: 25px;
+
+            border: 1px solid #ccc;
+
+        }
+
+
+
+        .subscribe-btn {
+
+            margin-top: 15px;
+
+            padding: 14px 25px;
+
+            border: none;
+
+            border-radius: 25px;
+
+            background: #004aad;
+
+            color: white;
+
+            cursor: pointer;
+
+        }
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+
+        <div class="container">
+
+
+            <!-- Brand -->
+            <a class="navbar-brand" href="#">
+                <img src="images/sticker.png" alt="Arfa Travels" class="nav-logo">
+                <span>ARFA TRAVELS & Tours</span>
+            </a>
+
+
+            <!-- Mobile Menu Button -->
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+
+                <i class="fas fa-bars"></i>
+
+            </button>
+
+
+            <!-- Navigation -->
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+
+                <ul class="navbar-nav ms-auto">
+
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#home">
+
+                            Home
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#about">
+
+                            About Us
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#services">
+
+                            Services
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#packages">
+
+                            Packages
+
+                        </a>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a class="nav-link" href="#contact">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section id="home" class="hero-section">
+
+
+        <div class="hero-overlay"></div>
+
+
+        <div class="container hero-content">
+
+
+            <p class="hero-subtitle">
+
+                YOUR JOURNEY. OUR RESPONSIBILITY.
+
+            </p>
+
+
+            <h1>
+
+                Explore The World
+
+                <br>
+
+                With <span>Arfa Travels</span>
+
+            </h1>
+
+
+            <p class="hero-description">
+
+                Discover unforgettable journeys, spiritual experiences,
+                and beautiful destinations with a trusted travel partner.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+
+                <a href="#packages" class="btn btn-primary">
+
+                    Explore Packages
+
+                </a>
+
+
+                <a href="#contact" class="btn btn-outline-light">
+
+                    Contact Us
+
+                </a>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section id="about" class="about-section">
+
+
+        <div class="container">
+
+
+            <div class="row align-items-center">
+
+
+                <div class="col-lg-6">
+
+
+                    <img src="images/About.jpg" class="img-fluid rounded-4 shadow" alt="Beautiful travel destination">
+
+
+                </div>
+
+
+                <div class="col-lg-6">
+
+
+                    <p class="section-label">
+
+                        ABOUT ARFA TRAVELS
+
+                    </p>
+
+
+                    <h2>
+
+                        Your Trusted Partner
+
+                        <span>Across The World</span>
+
+                    </h2>
+
+
+                    <p class="about-text">
+                        At Arfa Travels & Tours, we believe that every journey should be comfortable,
+                        memorable and stress-free.
+                        <a href="About.html" class="read-more">Read More</a>
+                    </p>
+
+
+                    <a href="#contact" class="btn btn-primary">
+
+                        Plan Your Journey
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= SERVICES SECTION ================= -->
+
+    <section id="services" class="services-section">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <p class="section-label">
+                    WHAT WE OFFER
+                </p>
+
+                <h2>
+                    Our Travel <span>Services</span>
+                </h2>
+
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Flight Booking -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-plane-departure" aria-hidden="true"></i>
+                        <h4>Air Ticket Booking</h4>
+                        <p>
+                            Domestic and international flight ticket booking
+                            with reliable assistance and competitive fares.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Flight Group Bookings -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-users"></i>
+                        <h4>Flight Group Bookings</h4>
+                        <p>
+                            Special group flight booking services for families,
+                            corporate teams, educational tours, and religious trips.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Hajj & Umrah -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-kaaba" aria-hidden="true"></i>
+                        <h4>Hajj & Umrah</h4>
+                        <p>
+                            Comfortable and carefully planned Hajj & Umrah
+                            packages with complete travel assistance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Visa Assistance -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-passport" aria-hidden="true"></i>
+                        <h4>Visa Assistance</h4>
+                        <p>
+                            Professional guidance for tourist, business,
+                            work, and student visa applications.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Certificate Attestation -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-file-signature"></i>
+                        <h4>Certificate Attestation</h4>
+                        <p>
+                            Study, Marriage, Birth, and Medical certificate
+                            attestation services for international use.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Emigration -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-globe"></i>
+                        <h4>Emigration Services</h4>
+                        <p>
+                            Complete emigration clearance assistance for overseas
+                            employment with professional guidance and support.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Holiday Packages -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-umbrella-beach" aria-hidden="true"></i>
+                        <h4>Holiday Packages</h4>
+                        <p>
+                            Explore beautiful destinations with customized
+                            domestic and international tour packages.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Worldwide Tourist Visa -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-earth-asia"></i>
+                        <h4>Worldwide Tourist & Visit Visa</h4>
+                        <p>
+                            Tourist and visit visa processing for destinations
+                            across the world with expert documentation support.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Passport Services -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-id-card" aria-hidden="true"></i>
+                        <h4>Passport Services</h4>
+                        <p>
+                            New passport applications, renewals,
+                            corrections, and Tatkal assistance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Currency Exchange -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-coins"></i>
+                        <h4>Currency Exchange</h4>
+                        <p>
+                            Safe and convenient foreign currency exchange
+                            services at competitive exchange rates.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Money Transfer -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-money-bill-wave" aria-hidden="true"></i>
+                        <h4>Money Transfer</h4>
+                        <p>
+                            Fast, secure, and reliable international
+                            money transfer services.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Transfast -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="service-card">
+                        <i class="fas fa-exchange-alt" aria-hidden="true"></i>
+                        <h4>Transfast</h4>
+                        <p>
+                            Quick, safe, and convenient international
+                            remittance services through Transfast.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PACKAGES SECTION ================= -->
+
+    <!-- ================= POPULAR PACKAGES ================= -->
+
+    <section id="packages" class="packages-section py-5">
+
+        <div class="container">
+
+            <div class="text-center mb-5">
+
+                <p class="section-label">DISCOVER YOUR NEXT DESTINATION</p>
+
+                <h2>Popular <span>Packages</span></h2>
+
+            </div>
+
+            <div id="packageCarousel" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <!-- ================= Dubai ================= -->
+
+                    <div class="carousel-item active">
+
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+
+                                <img src="images/Dubai.jpg" class="package-img" alt="Dubai">
+
+                            </div>
+
+                            <div class="col-lg-6 package-content">
+
+                                <h2>Dubai Package</h2>
+
+                                <p>
+                                    Experience the luxury of Dubai with
+                                    premium hotels, visa assistance,
+                                    sightseeing and unforgettable memories.
+                                </p>
+
+                                <ul>
+
+                                    <li>✔ Flight Included</li>
+
+                                    <li>✔ Hotel Accommodation</li>
+
+                                    <li>✔ Visa Assistance</li>
+
+                                    <li>✔ Desert Safari</li>
+
+                                    <li>✔ Burj Khalifa Visit</li>
+
+                                </ul>
+
+                                <a href="#contact" class="btn btn-primary mt-3">
+
+                                    Book Now
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ================= Kashmir ================= -->
+
+                    <div class="carousel-item">
+
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+
+                                <img src="images/Kashmir.jpg" class="package-img" alt="Kashmir">
+
+                            </div>
+
+                            <div class="col-lg-6 package-content">
+
+                                <h2>Kashmir Package</h2>
+
+                                <p>
+                                    Discover snow-covered mountains,
+                                    lakes and breathtaking valleys with
+                                    complete travel arrangements.
+                                </p>
+
+                                <ul>
+
+                                    <li>✔ Flight Included</li>
+
+                                    <li>✔ Hotel Stay</li>
+
+                                    <li>✔ Houseboat Experience</li>
+
+                                    <li>✔ Local Sightseeing</li>
+
+                                    <li>✔ Family & Honeymoon Tours</li>
+
+                                </ul>
+
+                                <a href="#contact" class="btn btn-primary mt-3">
+
+                                    Book Now
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ================= Umrah ================= -->
+
+                    <div class="carousel-item">
+
+                        <div class="row align-items-center">
+
+                            <div class="col-lg-6">
+
+                                <img src="images/Umrah.jpg" class="package-img" alt="Umrah">
+
+                            </div>
+
+                            <div class="col-lg-6 package-content">
+
+                                <h2>Umrah Package</h2>
+
+                                <p>
+                                    Perform your sacred journey with
+                                    complete visa processing, hotels,
+                                    transport and guidance.
+                                </p>
+
+                                <ul>
+
+                                    <li>✔ Umrah Visa</li>
+
+                                    <li>✔ Hotel Near Haram</li>
+
+                                    <li>✔ Transport</li>
+
+                                    <li>✔ Guided Assistance</li>
+
+                                    <li>✔ Affordable Packages</li>
+
+                                </ul>
+
+                                <a href="#contact" class="btn btn-primary mt-3">
+
+                                    Book Now
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Previous -->
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#packageCarousel"
+                    data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon"></span>
+
+                </button>
+
+                <!-- Next -->
+
+                <button class="carousel-control-next" type="button" data-bs-target="#packageCarousel"
+                    data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon"></span>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="why-section">
+
+
+        <div class="container">
+
+
+            <div class="text-center mb-5">
+
+
+                <p class="section-label">
+
+                    WHY CHOOSE US
+
+                </p>
+
+
+                <h2>
+
+                    Travel With <span>Confidence</span>
+
+                </h2>
+
+
+            </div>
+
+
+            <div class="row text-center">
+
+
+                <!-- Trusted Service -->
+
+                <div class="col-md-3">
+
+                    <div class="why-box">
+
+
+                        <i class="fas fa-shield-halved" aria-hidden="true"></i>
+
+
+                        <h4>
+
+                            Trusted Service
+
+                        </h4>
+
+
+                        <p>
+
+                            Reliable support throughout your journey.
+
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- Best Value -->
+
+                <div class="col-md-3">
+
+                    <div class="why-box">
+
+
+                        <i class="fas fa-wallet" aria-hidden="true"></i>
+
+
+                        <h4>
+
+                            Best Value
+
+                        </h4>
+
+
+                        <p>
+
+                            Packages designed for your budget.
+
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- Expert Support -->
+
+                <div class="col-md-3">
+
+                    <div class="why-box">
+
+
+                        <i class="fas fa-headset" aria-hidden="true"></i>
+
+
+                        <h4>
+
+                            Expert Support
+
+                        </h4>
+
+
+                        <p>
+
+                            Professional assistance when you need it.
+
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+                <!-- Global Travel -->
+
+                <div class="col-md-3">
+
+                    <div class="why-box">
+
+
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+
+
+                        <h4>
+
+                            Global Travel
+
+                        </h4>
+
+
+                        <p>
+
+                            Explore destinations around the world.
+
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+
+    <section id="contact" class="contact-section">
+
+
+        <div class="container">
+
+
+            <div class="row">
+
+
+                <div class="col-lg-6">
+
+
+                    <p class="section-label">
+
+                        PLAN YOUR JOURNEY
+
+                    </p>
+
+
+                    <h2>
+
+                        Let's Make Your
+
+                        <span>Dream Trip</span>
+
+                        Happen
+
+                    </h2>
+
+
+                    <p>
+
+                        Contact Arfa Travels & Tours today and
+                        start planning your next journey.
+
+                    </p>
+                    <!-- ================= CONTACT PERSONS ================= -->
+
+                    <div class="row g-4 mt-4">
+
+                        <!-- Contact Person 1 -->
+                        <div class="col-lg-6">
+
+                            <div class="contact-card">
+                                <h4>Shaikh Moqtar <h6>Director</h6>
+                                </h4>
+
+                                <p>
+                                    <i class="fas fa-phone-alt"></i>
+                                    +91 9848807204
+                                </p>
+
+                                <div class="d-flex gap-2">
+
+                                    <a href="tel:+919848807204" class="btn btn-primary">
+                                        <i class="fas fa-phone"></i> Call
+                                    </a>
+
+                                    <a href="https://wa.me/919848807204" target="_blank" class="btn btn-success">
+                                        <i class="fab fa-whatsapp"></i> WhatsApp
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <!-- Contact Person 2 -->
+                        <div class="col-lg-6">
+
+                            <div class="contact-card">
+
+                                <h4>Shaikh Nazeem(najju) <h6>Managing Director</h6>
+                                </h4>
+
+                                <p>
+                                    <i class="fas fa-phone-alt"></i>
+                                    +91 9866904886
+                                </p>
+
+                                <div class="d-flex gap-2">
+
+                                    <a href="tel:+919866904886" class="btn btn-primary">
+                                        <i class="fas fa-phone"></i> Call
+                                    </a>
+
+                                    <a href="https://wa.me/919866904886" target="_blank" class="btn btn-success">
+                                        <i class="fab fa-whatsapp"></i> WhatsApp
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-lg-6">
+
+
+                    <form action="#" method="POST">
+
+
+                        <input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+
+
+                        <input type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" required>
+
+
+                        <input type="email" name="email" placeholder="Email Address" autocomplete="email">
+
+
+                        <input type="text" name="destination" placeholder="Travel Destination">
+
+
+                        <textarea name="message" placeholder="Tell us about your travel plans"></textarea>
+
+
+                        <button type="submit" class="btn btn-primary">
+
+                            Send Enquiry
+
+                        </button>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3466.621458069272!2d78.70459337472852!3d18.824667159815526!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcd0b2155d1aa77%3A0xc81f7b245387b2f5!2sArfa%20Travels%20%26%20Tours!5e1!3m2!1sen!2sin!4v1785238772338!5m2!1sen!2sin"
+            width="1100" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+
+        <div class="container text-center">
+
+
+            <h3>
+
+                ARFA TRAVELS & TOURS
+
+            </h3>
+
+
+            <p>
+
+                Making your journey memorable.
+
+            </p>
+
+
+            <p>
+
+                &copy; 2026 Arfa Travels & Tours.
+                All Rights Reserved.
+
+                <a href="mailto:arfatravels204@gmail.com">
+                    arfatravels204@gmail.com
+                </a>
+
+            </p>
+
+
+        </div>
+
+    </footer>
+    <!-- WhatsApp Chat Button -->
+
+    <a href="https://wa.me/9848621870?text=Hello%20Arfa%20Travels%20%26%20Tours,%20I%20would%20like%20to%20know%20about%20your%20travel%20services."
+        class="whatsapp-chat" target="_blank">
+
+        <i class="fab fa-whatsapp"></i>
+
+        <span>Let's Chat</span>
+
+    </a>
+
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+
+    <!-- Navbar Scroll Effect -->
+
+    <script>
+
+        window.addEventListener("scroll", function () {
+
+            const navbar = document.querySelector(".navbar");
+
+            if (navbar) {
+
+                if (window.scrollY > 80) {
+
+                    navbar.classList.add("scrolled");
+
+                } else {
+
+                    navbar.classList.remove("scrolled");
+
+                }
+
+            }
+
+        });
+
+    </script>
+
+    <!-- PREMIUM SUBSCRIBE POPUP -->
+
+    <div class="travel-popup" id="travelPopup">
+
+        <div class="travel-popup-box">
+
+            <button class="popup-close" onclick="closeTravelPopup()">
+                ×
+            </button>
+
+
+            <div class="popup-content">
+
+                <h2>
+                    🌍 Your Next Journey Starts Here
+                </h2>
+
+                <p>
+                    Join Arfa Travels and receive exclusive travel deals,
+                    flight offers and holiday updates.
+                </p>
+
+
+                <div class="popup-features">
+
+                    <div>
+                        ✈️
+                        <span>Flight Offers</span>
+                    </div>
+
+                    <div>
+                        🕌
+                        <span>Umrah & Hajj Packages</span>
+                    </div>
+
+                    <div>
+                        🛂
+                        <span>Visa Updates</span>
+                    </div>
+
+                    <div>
+                        🌴
+                        <span>Holiday Discounts</span>
+                    </div>
+
+                </div>
+
+
+                <input type="email" id="subscriberEmail" placeholder="Enter your email">
+
+
+                <button class="subscribe-btn" onclick="subscribeEmail()">
+
+                    GET EXCLUSIVE DEALS
+
+                </button>
+                <button class="later-btn" onclick="maybeLater()">
+                    Maybe Later
+                </button>
+                <div class="success-message" id="successMessage">
+
+                    <div class="success-icon">🎉</div>
+
+                    <h3>Thank You!</h3>
+
+                    <p>
+                        You have successfully subscribed to
+                        <strong>Arfa Travels & Tours</strong>.<br><br>
+
+                        We'll keep you updated with exclusive flight offers,
+                        Umrah packages, visa services and holiday deals.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+
+
+        // Show popup after 5 seconds
+        window.addEventListener("load", function () {
+
+            setTimeout(showPopup, 5000);
+
+        });
+
+
+        function showPopup() {
+
+            document.getElementById("travelPopup").style.display = "flex";
+
+        }
+
+
+        // Close popup
+        function closeTravelPopup() {
+
+            document.getElementById("travelPopup").style.display = "none";
+
+        }
+
+
+        // Maybe Later
+        function maybeLater() {
+
+            closeTravelPopup();
+
+            // Show popup again after 5 minutes
+            setTimeout(showPopup, 300000);
+
+        }
+
+
+        // Subscribe
+        function subscribeEmail() {
+
+            let email = document.getElementById("subscriberEmail").value;
+
+            if (email == "") {
+
+                alert("Please enter your email.");
+
+                return;
+
+            }
+
+            fetch("https://script.google.com/macros/s/AKfycbyt-NFkurJt8OxLkIlsgA0K-SyorpJXst7LPCWlIWDUotngqAb4ZDxgkTDkFrCkrNEq_g/exec", {
+
+                method: "POST",
+
+                body: new URLSearchParams({
+
+                    email: email
+
+                })
+
+            })
+
+                .then(response => response.text())
+
+                .then(() => {
+
+                    document.getElementById("successMessage").style.display = "block";
+
+                    // Hide input and buttons
+                    document.getElementById("subscriberEmail").style.display = "none";
+
+                    document.querySelector(".subscribe-btn").style.display = "none";
+
+                    document.querySelector(".later-btn").style.display = "none";
+
+                    // Close popup after 4 seconds
+                    setTimeout(function () {
+
+                        closeTravelPopup();
+
+                    }, 4000);
+
+                });
+
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,192 @@
+/* ==========================================================
+   ABOUT PAGE
+========================================================== */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    /* Background Image */
+    background-image:
+        linear-gradient(
+            rgba(209, 242, 205, 0.82),
+            rgba(177, 236, 135, 0.82)
+        ),
+        url("images/logo.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    color: #ffffff;
+
+    overflow-x: hidden;
+}
+
+/* ==========================================================
+   ABOUT SECTION
+========================================================== */
+
+.about-page{
+
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 80px auto;
+
+    padding: 60px;
+
+    background: rgba(255,255,255,0.10);
+
+    backdrop-filter: blur(12px);
+
+    border-radius: 20px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.35);
+
+}
+
+/* ==========================================================
+   HEADING
+========================================================== */
+
+.about-page h1{
+
+    text-align: center;
+
+    font-size: 48px;
+
+    color: #1f3817;
+
+    margin-bottom: 35px;
+
+}
+
+/* ==========================================================
+   PARAGRAPHS
+========================================================== */
+
+.about-page p{
+
+    font-size: 18px;
+
+    line-height: 2;
+
+    text-align: justify;
+
+    margin-bottom: 25px;
+
+    color: #272525;
+
+}
+
+/* ==========================================================
+   LAST HEADING
+========================================================== */
+
+.about-page h3{
+
+    text-align: center;
+
+    color: #234523;
+
+    margin-top: 40px;
+
+    font-size: 30px;
+
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media (max-width:768px){
+
+    .about-page{
+
+        width:95%;
+        padding:30px 20px;
+
+    }
+
+    .about-page h1{
+
+        font-size:34px;
+
+    }
+
+    .about-page p{
+
+        font-size:16px;
+
+    }
+
+    .about-page h3{
+
+        font-size:24px;
+
+    }
+
+}
+/* go back button/*
+
+/* ===========================
+   BACK TO HOME BUTTON
+=========================== */
+
+.back-home{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    margin:30px;
+
+    padding:14px 28px;
+
+    background:linear-gradient(135deg,#004aad,#007bff);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    box-shadow:0 10px 25px rgba(0,74,173,.30);
+
+    transition:.3s ease;
+
+}
+
+.back-home:hover{
+
+    transform:translateY(-3px);
+
+    background:linear-gradient(135deg,#7fe27f,#2c2f31);
+
+    color:#fff;
+
+    box-shadow:0 15px 35px rgba(0,74,173,.40);
+
+}
+
+.back-home i{
+
+    font-size:18px;
+
+}
